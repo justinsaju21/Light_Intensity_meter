@@ -1,0 +1,13 @@
+# VS Code
+.vscode/
+
+# MacOS
+.DS_Store
+
+# Arduino
+*.elf
+*.bin
+*.hex
+*.map
+build/
+output/
